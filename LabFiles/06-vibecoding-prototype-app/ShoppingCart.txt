@@ -1,0 +1,29 @@
+FRUIT SHOP - SHOPPING CART PAGE
+Low-fidelity desktop layout
+
++----------------------+-----------------------------------------------+
+| FRUIT SHOP           | Shopping cart                               |
+|   🍎 Products        |                                               |
+|   🔍 ProductDetails  | Product          Quantity   Line total        |
+| > 🛒 ShoppingCart    | ------------------------------------------- |
+|   ✅ Checkout        | 🍎 Apples        [ 2.0 lb ]  $4.98 [Remove]   |
+|                      | 🍌 Bananas       [ 1.0 lb ]  $0.69 [Remove]   |
+|                      |                                               |
+|                      | Cart total:                  $5.67            |
+|                      | [Continue shopping]          [Go to checkout] |
++----------------------+-----------------------------------------------+
+
+The quantity controls update each line total and the cart total.
+Remove deletes that product from the cart.
+
+Empty cart state:
+
++----------------------+-----------------------------------------------+
+| FRUIT SHOP           | Shopping cart                               |
+|   🍎 Products        | Your cart is empty.                         |
+|   🔍 ProductDetails  | [Browse Products]                            |
+| > 🛒 ShoppingCart    |                                               |
+|   ✅ Checkout        |                                               |
++----------------------+-----------------------------------------------+
+
+On narrow screens, cart rows and their controls may wrap or stack vertically.

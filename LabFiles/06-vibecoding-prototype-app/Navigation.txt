@@ -1,0 +1,42 @@
+FRUIT SHOP - NAVIGATION WIREFRAMES
+Navigation is shown on every page.
+It stays anchored at the left edge while the page content scrolls, in expanded
+or collapsed mode at every viewport size.
+
+EXPANDED (viewport 600 pixels wide or wider)
+
++----------------------+
+| FRUIT SHOP           |
+|                      |
+| > 🍎 Products        |
+|   🔍 ProductDetails  |
+|   🛒 ShoppingCart    |
+|   ✅ Checkout        |
++----------------------+
+
+COLLAPSED (viewport narrower than 600 pixels)
+
++------+
+| FS   |
+|      |
+|  🍎  |
+|   P  |
+|  🔍  |
+|  PD  |
+|  🛒  |
+|  SC  |
+|  ✅  |
+|   C  |
++------+
+
+Abbreviations:
+P  = Products
+PD = ProductDetails
+SC = ShoppingCart
+C  = Checkout
+
+The current page is marked as active with ">". Each item is a usable link.
+Provide the full page name to assistive technology or as a tooltip when
+only the abbreviation is visible.
+Show the page emoji beside the full label when expanded; when collapsed,
+center the emoji horizontally above its one- or two-letter abbreviation.

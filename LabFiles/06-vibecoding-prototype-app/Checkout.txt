@@ -1,0 +1,26 @@
+FRUIT SHOP - CHECKOUT PAGE
+Low-fidelity desktop layout
+
++----------------------+-----------------------------------------------+
+| FRUIT SHOP           | Checkout                                    |
+|   🍎 Products        |                                               |
+|   🔍 ProductDetails  | Order summary                               |
+|   🛒 ShoppingCart    | Product          Quantity   Price             |
+| > ✅ Checkout        | ------------------------------------------- |
+|                      | 🍎 Apples        2.0 lb      $4.98            |
+|                      | 🍌 Bananas       1.0 lb      $0.69            |
+|                      |                                               |
+|                      | Total:                       $5.67            |
+|                      |                                               |
+|                      | [Process Order]                              |
+|                      |                                               |
+|                      | Simulated confirmation appears here after    |
+|                      | processing; no payment is taken.             |
++----------------------+-----------------------------------------------+
+
+Show each product, quantity, calculated line total, and the overall total.
+Process Order displays a confirmation only. It does not collect payment or
+send an order to a backend service.
+
+On narrow screens, the summary can stack its product, quantity, and price
+information vertically.

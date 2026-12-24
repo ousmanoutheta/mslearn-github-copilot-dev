@@ -1,0 +1,45 @@
+FRUIT SHOP - PRODUCTS PAGE
+Low-fidelity desktop layout
+
++----------------------+-----------------------------------------------+
+| FRUIT SHOP           | Products                                      |
+| > 🍎 Products        | Browse fruit                                  |
+|   🔍 ProductDetails  |                                               |
+|   🛒 ShoppingCart    | +-------------------------------------------+ |
+|   ✅ Checkout        | | 🍎 Apples          $2.49 / lb             | |
+|                      | | Quantity [ 1.0 ]   [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍌 Bananas         $0.69 / lb             | |
+|                      | | Quantity [ 1.0 ]   [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍊 Oranges         $1.99 / lb             | |
+|                      | | Quantity [ 1.0 ]   [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍓 Strawberries    $4.99 / container      | |
+|                      | | Quantity [ 1 ]     [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍇 Grapes          $3.49 / lb             | |
+|                      | | Quantity [ 1.0 ]   [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍉 Watermelon      $0.79 / lb             | |
+|                      | | Quantity [ 1.0 ]   [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍍 Pineapple       $3.99 / each           | |
+|                      | | Quantity [ 1 ]     [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🥭 Mangoes         $1.49 / each           | |
+|                      | | Quantity [ 1 ]     [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍐 Pears           $2.29 / lb             | |
+|                      | | Quantity [ 1.0 ]   [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | | 🍋 Lemons          $0.79 / each           | |
+|                      | | Quantity [ 1 ]     [Details] [Add to cart]| |
+|                      | +-------------------------------------------+ |
+|                      | [Added to cart feedback appears here]         |
++----------------------+-----------------------------------------------+
+
+Selecting a product or its Details control opens ProductDetails.
+Quantities must be greater than zero. Fractional quantities are allowed
+for products sold by weight. On narrow screens, product controls may wrap
+or stack vertically.

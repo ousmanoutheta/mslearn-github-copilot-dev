@@ -1,0 +1,30 @@
+FRUIT SHOP - PRODUCT DETAILS PAGE
+Low-fidelity desktop layout
+
++----------------------+-----------------------------------------------+
+| FRUIT SHOP           | Product details                              |
+|   🍎 Products        |                                               |
+| > 🔍 ProductDetails  | [< Back to Products]                         |
+|   🛒 ShoppingCart    |                                               |
+|   ✅ Checkout        |                    🍎                         |
+|                      |                  Apples                       |
+|                      | Crisp, sweet apples for snacking or baking.  |
+|                      |                                               |
+|                      | Price: $2.49 / lb                            |
+|                      | Quantity [ 1.0 ]          [Add to cart]      |
+|                      | [Added to cart feedback appears here]        |
++----------------------+-----------------------------------------------+
+
+The selected product supplies the name, description, unit price, and emoji.
+The quantity control allows values greater than zero; fractional quantities
+are supported for products sold by weight.
+
+If no product is selected:
+
++----------------------+-----------------------------------------------+
+| FRUIT SHOP           | Product details                              |
+|   🍎 Products        | No product selected.                         |
+| > 🔍 ProductDetails  | [Browse Products]                            |
+|   🛒 ShoppingCart    |                                               |
+|   ✅ Checkout        |                                               |
++----------------------+-----------------------------------------------+

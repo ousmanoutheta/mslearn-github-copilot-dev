@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse fresh fruit and add items to your cart.">
+    <title>Products | Fruit Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="Products">
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="Products.html" aria-label="Fruit Shop home">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span class="brand-name">Fruit Shop</span>
+        </a>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a class="nav-link" data-nav="Products" href="Products.html" aria-label="Products">
+            <span class="nav-emoji" aria-hidden="true">🍎</span>
+            <span class="nav-short" aria-hidden="true">P</span><span class="nav-label">Products</span>
+          </a>
+          <a class="nav-link" data-nav="ProductDetails" href="ProductDetails.html" aria-label="Product details">
+            <span class="nav-emoji" aria-hidden="true">🔍</span>
+            <span class="nav-short" aria-hidden="true">PD</span><span class="nav-label">ProductDetails</span>
+          </a>
+          <a class="nav-link" data-nav="ShoppingCart" href="ShoppingCart.html" aria-label="Shopping cart">
+            <span class="nav-emoji" aria-hidden="true">🛒</span>
+            <span class="nav-short" aria-hidden="true">SC</span><span class="nav-label">ShoppingCart</span>
+            <span class="nav-count" data-cart-count aria-hidden="true" hidden>0</span>
+          </a>
+          <a class="nav-link" data-nav="Checkout" href="Checkout.html" aria-label="Checkout">
+            <span class="nav-emoji" aria-hidden="true">✅</span>
+            <span class="nav-short" aria-hidden="true">C</span><span class="nav-label">Checkout</span>
+          </a>
+        </nav>
+        <p class="sidebar-note">A little fruit goes a long way.</p>
+      </aside>
+
+      <main class="main-content">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">Fresh picks, happy days</p>
+            <h1>Shop fruit</h1>
+            <p class="page-intro">Choose something delicious for your basket.</p>
+          </div>
+          <a class="header-cart-link" href="ShoppingCart.html">View cart <span aria-hidden="true">→</span></a>
+        </header>
+        <div class="storage-warning" data-storage-warning role="status" hidden></div>
+        <section class="product-grid" id="product-list" aria-label="Fruit products"></section>
+        <p class="feedback" data-feedback role="status" aria-live="polite" hidden></p>
+      </main>
+    </div>
+  </body>
+</html>
